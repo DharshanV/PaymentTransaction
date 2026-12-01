@@ -1,9 +1,16 @@
 cmake_minimum_required(VERSION 3.25)
 
+include(FetchContent)
+
 project(PaymentTransaction LANGUAGES CXX)
 
-find_package(Tracy REQUIRED)
-find_package(spdlog REQUIRED)
+# spdlog
+FetchContent_Declare(
+    spdlog
+    GIT_REPOSITORY https://github.com/gabime/spdlog
+    GIT_TAG        v1.15.0
+)
+FetchContent_MakeAvailable(spdlog)
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 

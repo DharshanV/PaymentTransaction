@@ -16,6 +16,5 @@ set(SERVER_TARGET payment-server)
 add_executable(${SERVER_TARGET} PaymentServer.cpp)
 target_link_libraries(${SERVER_TARGET} PRIVATE
     ${CORE_LIB_TARGET}
-    Tracy::TracyClient
 )
 install(TARGETS ${SERVER_TARGET} DESTINATION bin)
